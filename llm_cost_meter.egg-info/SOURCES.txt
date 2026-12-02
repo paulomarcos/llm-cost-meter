@@ -1,9 +1,0 @@
-pyproject.toml
-llm_cost_meter/__init__.py
-llm_cost_meter/meter.py
-llm_cost_meter/report.py
-llm_cost_meter.egg-info/PKG-INFO
-llm_cost_meter.egg-info/SOURCES.txt
-llm_cost_meter.egg-info/dependency_links.txt
-llm_cost_meter.egg-info/requires.txt
-llm_cost_meter.egg-info/top_level.txt
